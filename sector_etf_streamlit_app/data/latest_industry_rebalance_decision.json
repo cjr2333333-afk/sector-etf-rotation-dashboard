@@ -1,6 +1,6 @@
 {
   "target_diagnostics": {
-    "asof_date": "2026-11-27",
+    "asof_date": "2026-11-30",
     "selected_tickers": [
       "XLI",
       "XLV"
@@ -18,15 +18,15 @@
     "defensive_asset": "CASH",
     "method": "Risk parity baseline with deterministic edge tilt, annualized volatility targeting, and constrained projection",
     "risk_parity_weights": {
-      "XLI": 0.4902545193599453,
-      "XLV": 0.5097454806400546
+      "XLI": 0.49207443131403955,
+      "XLV": 0.5079255686859604
     },
     "tilted_relative_weights": {
-      "XLI": 0.5024508063983018,
-      "XLV": 0.49754919360169814
+      "XLI": 0.5042712045689266,
+      "XLV": 0.4957287954310735
     },
-    "sector_exposure_after_vol_target": 0.595169188154183,
-    "final_sector_exposure": 0.5951691881541828,
+    "sector_exposure_after_vol_target": 0.5911348063594825,
+    "final_sector_exposure": 0.5911348063594823,
     "constraint_errors": []
   },
   "trade_diagnostics": {
