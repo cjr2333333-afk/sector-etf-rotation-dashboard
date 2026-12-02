@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:03:20.942465",
+  "generated_at": "2026-12-02T17:43:02.941129",
   "source_recipes": "sector_outperformance_ensemble_best_ensemble_by_sector.csv",
   "outputs": [
     "final_sector_outperformance_robust_ensemble_predictions.csv",

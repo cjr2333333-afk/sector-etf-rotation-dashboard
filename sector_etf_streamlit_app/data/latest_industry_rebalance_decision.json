@@ -1,40 +1,42 @@
 {
   "target_diagnostics": {
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-02",
     "selected_tickers": [
       "XLI",
-      "XLV"
+      "XLV",
+      "XLK"
     ],
     "overlay": {
-      "target_vol": 0.1,
-      "force_cash": true,
-      "max_sector_exposure": 0.6,
-      "max_sector_count": 2,
-      "trigger_type": "EMERGENCY_TREND",
-      "triggers": [
-        "SPY below 200-day SMA for 3 consecutive trading days"
-      ]
+      "target_vol": 0.12,
+      "force_cash": false,
+      "max_sector_exposure": 1.0,
+      "max_sector_count": 3,
+      "trigger_type": "TIME_BASED",
+      "triggers": []
     },
     "defensive_asset": "CASH",
     "method": "Risk parity baseline with deterministic edge tilt, annualized volatility targeting, and constrained projection",
+    "defensive_asset_override": "SPY-only volatility 21.31% exceeded target 12.00%; cash used for unallocated risk budget.",
     "risk_parity_weights": {
-      "XLI": 0.49207443131403955,
-      "XLV": 0.5079255686859604
+      "XLI": 0.33115748274358386,
+      "XLV": 0.4720260574753332,
+      "XLK": 0.19681645978108303
     },
     "tilted_relative_weights": {
-      "XLI": 0.5042712045689266,
-      "XLV": 0.4957287954310735
+      "XLI": 0.33709602294513896,
+      "XLV": 0.4720983524844856,
+      "XLK": 0.19080562457037545
     },
-    "sector_exposure_after_vol_target": 0.5911348063594825,
-    "final_sector_exposure": 0.5911348063594823,
+    "sector_exposure_after_vol_target": 0.6381121471768968,
+    "final_sector_exposure": 0.6381121471768969,
     "constraint_errors": []
   },
   "trade_diagnostics": {
     "raw_one_way_turnover": 1.0,
-    "allowed_one_way_turnover": 0.35,
-    "executed_one_way_turnover": 0.35,
-    "turnover_scale_factor": 0.35,
+    "allowed_one_way_turnover": 0.3,
+    "executed_one_way_turnover": 0.30000000000000004,
+    "turnover_scale_factor": 0.3,
     "rolling_annual_turnover_before_trade": 0.0,
-    "trigger_type": "EMERGENCY_TREND"
+    "trigger_type": "TIME_BASED"
   }
 }
