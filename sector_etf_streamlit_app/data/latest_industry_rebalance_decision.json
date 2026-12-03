@@ -1,6 +1,6 @@
 {
   "target_diagnostics": {
-    "asof_date": "2026-12-02",
+    "asof_date": "2026-12-03",
     "selected_tickers": [
       "XLI",
       "XLV",
@@ -16,19 +16,19 @@
     },
     "defensive_asset": "CASH",
     "method": "Risk parity baseline with deterministic edge tilt, annualized volatility targeting, and constrained projection",
-    "defensive_asset_override": "SPY-only volatility 21.31% exceeded target 12.00%; cash used for unallocated risk budget.",
+    "defensive_asset_override": "SPY-only volatility 21.51% exceeded target 12.00%; cash used for unallocated risk budget.",
     "risk_parity_weights": {
-      "XLI": 0.33115748274358386,
-      "XLV": 0.4720260574753332,
-      "XLK": 0.19681645978108303
+      "XLI": 0.33302714462565736,
+      "XLV": 0.4717073363082157,
+      "XLK": 0.195265519066127
     },
     "tilted_relative_weights": {
-      "XLI": 0.33709602294513896,
-      "XLV": 0.4720983524844856,
-      "XLK": 0.19080562457037545
+      "XLI": 0.33991466953183036,
+      "XLV": 0.47027207620217387,
+      "XLK": 0.1898132542659958
     },
-    "sector_exposure_after_vol_target": 0.6381121471768968,
-    "final_sector_exposure": 0.6381121471768969,
+    "sector_exposure_after_vol_target": 0.6337057008007122,
+    "final_sector_exposure": 0.6337057008007122,
     "constraint_errors": []
   },
   "trade_diagnostics": {

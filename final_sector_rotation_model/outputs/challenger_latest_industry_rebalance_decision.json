@@ -1,43 +1,43 @@
 {
   "model_role": "challenger",
   "target_diagnostics": {
-    "asof_date": "2026-11-30",
+    "asof_date": "2026-12-03",
     "selected_tickers": [
       "XLP",
       "XLE"
     ],
     "overlay": {
-      "target_vol": 0.1,
-      "force_cash": true,
-      "max_sector_exposure": 0.6,
-      "max_sector_count": 2,
-      "trigger_type": "EMERGENCY_TREND",
+      "target_vol": 0.12,
+      "force_cash": false,
+      "max_sector_exposure": 0.8,
+      "max_sector_count": 3,
+      "trigger_type": "TIME_BASED",
       "triggers": [
-        "SPY below 200-day SMA for 3 consecutive trading days",
         "Only 2 BUY sectors: sector exposure capped at 80%"
       ]
     },
     "defensive_asset": "CASH",
     "method": "Risk parity baseline with deterministic edge tilt, annualized volatility targeting, and constrained projection",
+    "defensive_asset_override": "SPY-only volatility 21.51% exceeded target 12.00%; cash used for unallocated risk budget.",
     "risk_parity_weights": {
-      "XLP": 0.5646302844772813,
-      "XLE": 0.4353697155227188
+      "XLP": 0.566780550688353,
+      "XLE": 0.4332194493116471
     },
     "tilted_relative_weights": {
-      "XLP": 0.5765839604212606,
-      "XLE": 0.4234160395787394
+      "XLP": 0.5787192378078371,
+      "XLE": 0.42128076219216287
     },
-    "sector_exposure_after_vol_target": 0.6,
+    "sector_exposure_after_vol_target": 0.7784226155125039,
     "final_sector_exposure": 0.55,
     "constraint_errors": []
   },
   "trade_diagnostics": {
     "raw_one_way_turnover": 1.0,
-    "allowed_one_way_turnover": 0.35,
-    "executed_one_way_turnover": 0.35,
-    "turnover_scale_factor": 0.35,
+    "allowed_one_way_turnover": 0.3,
+    "executed_one_way_turnover": 0.3,
+    "turnover_scale_factor": 0.3,
     "rolling_annual_turnover_before_trade": 0.0,
-    "trigger_type": "EMERGENCY_TREND"
+    "trigger_type": "TIME_BASED"
   },
-  "generated_at": "2026-12-03T01:43:04.339016+08:00"
+  "generated_at": "2026-12-04T05:41:47.051738+08:00"
 }
