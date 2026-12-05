@@ -1,7 +1,7 @@
 {
   "model_role": "challenger",
   "target_diagnostics": {
-    "asof_date": "2026-12-03",
+    "asof_date": "2026-12-04",
     "selected_tickers": [
       "XLP",
       "XLE"
@@ -18,16 +18,16 @@
     },
     "defensive_asset": "CASH",
     "method": "Risk parity baseline with deterministic edge tilt, annualized volatility targeting, and constrained projection",
-    "defensive_asset_override": "SPY-only volatility 21.51% exceeded target 12.00%; cash used for unallocated risk budget.",
+    "defensive_asset_override": "SPY-only volatility 21.73% exceeded target 12.00%; cash used for unallocated risk budget.",
     "risk_parity_weights": {
-      "XLP": 0.566780550688353,
-      "XLE": 0.4332194493116471
+      "XLP": 0.5654019400439456,
+      "XLE": 0.4345980599560544
     },
     "tilted_relative_weights": {
-      "XLP": 0.5787192378078371,
-      "XLE": 0.42128076219216287
+      "XLP": 0.5773502883891354,
+      "XLE": 0.4226497116108645
     },
-    "sector_exposure_after_vol_target": 0.7784226155125039,
+    "sector_exposure_after_vol_target": 0.7753781610719827,
     "final_sector_exposure": 0.55,
     "constraint_errors": []
   },
@@ -39,5 +39,5 @@
     "rolling_annual_turnover_before_trade": 0.0,
     "trigger_type": "TIME_BASED"
   },
-  "generated_at": "2026-12-04T05:41:47.051738+08:00"
+  "generated_at": "2026-12-05T11:44:35.894230+08:00"
 }
